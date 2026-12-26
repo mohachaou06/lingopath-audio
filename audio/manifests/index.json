@@ -1,0 +1,93 @@
+{
+  "version": 1,
+  "generatedAt": "2026-12-26T17:15:51.439Z",
+  "totalClips": 36901,
+  "totalAudioBytes": 856921344,
+  "monolithicManifestBytes": 19324432,
+  "shards": {
+    "de-a1": {
+      "file": "manifests/de-a1.json",
+      "count": 3199,
+      "totalBytes": 49828584,
+      "manifestBytes": 286246,
+      "sha256": "8c0f664f193aa8ea6a0ebaa6063850d71ed2a4110f51baa98751288b938f8b74"
+    },
+    "de-a2": {
+      "file": "manifests/de-a2.json",
+      "count": 3015,
+      "totalBytes": 60605880,
+      "manifestBytes": 270049,
+      "sha256": "872535a3ac753d65f7bde8df89d86b1b651c43685064ee2cfb0b73037f894c8b"
+    },
+    "de-b1": {
+      "file": "manifests/de-b1.json",
+      "count": 3029,
+      "totalBytes": 71231832,
+      "manifestBytes": 271455,
+      "sha256": "55783b476f6fc0d33901e4594b4814b9c2deca89376d302583310a191aa63a7e"
+    },
+    "de-b2": {
+      "file": "manifests/de-b2.json",
+      "count": 2944,
+      "totalBytes": 83614608,
+      "manifestBytes": 263949,
+      "sha256": "c87cae872be92420608064ce0e71aafacd5d9196bf6d3ba82bfdd23562a8326a"
+    },
+    "en-a1": {
+      "file": "manifests/en-a1.json",
+      "count": 3193,
+      "totalBytes": 79545648,
+      "manifestBytes": 286659,
+      "sha256": "688c01458dee50661bb15afea45fa67e68a7c82e135336468722bd5a21cf51d1"
+    },
+    "en-a2": {
+      "file": "manifests/en-a2.json",
+      "count": 3106,
+      "totalBytes": 86029896,
+      "manifestBytes": 278986,
+      "sha256": "6690322ebd711bbe12580bdaf5f87794df454ae516d28ff201629eb3bc01a6ee"
+    },
+    "en-b1": {
+      "file": "manifests/en-b1.json",
+      "count": 3068,
+      "totalBytes": 95758608,
+      "manifestBytes": 275671,
+      "sha256": "db167cc61b5be6a6b6273ec87a6a0df48a13d1e540ab7876b51252814e5eaaad"
+    },
+    "en-b2": {
+      "file": "manifests/en-b2.json",
+      "count": 2961,
+      "totalBytes": 111922344,
+      "manifestBytes": 266186,
+      "sha256": "53bff179c670337794347383996a4942857ec3db5295ccba5fa60b33363e3a7a"
+    },
+    "fr-a1": {
+      "file": "manifests/fr-a1.json",
+      "count": 3178,
+      "totalBytes": 41550144,
+      "manifestBytes": 284198,
+      "sha256": "61285aad28aa324781609e8060c37bf4b8e369734ae22002d1ea1c332b499879"
+    },
+    "fr-a2": {
+      "file": "manifests/fr-a2.json",
+      "count": 3136,
+      "totalBytes": 49146168,
+      "manifestBytes": 280657,
+      "sha256": "40a17a65def56d0c0827ecb490e8cb9c1d1c8608402cf2c96a1a66cfdd153eca"
+    },
+    "fr-b1": {
+      "file": "manifests/fr-b1.json",
+      "count": 3121,
+      "totalBytes": 58560936,
+      "manifestBytes": 279489,
+      "sha256": "095a0a9f9c70a9a9716358f730e09ff896541eafd8518afd8320b14a3d6ad9ff"
+    },
+    "fr-b2": {
+      "file": "manifests/fr-b2.json",
+      "count": 2951,
+      "totalBytes": 69126696,
+      "manifestBytes": 264473,
+      "sha256": "7a4aa82b60c5f0929e2292fe11b7124e0a99deacb2b8712085a677bf77eeefdc"
+    }
+  }
+}
